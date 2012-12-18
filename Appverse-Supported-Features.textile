@@ -1,41 +1,114 @@
 *Supported Features*
-The following table shows the Appverse APIs available for each mobile platform:
+The following table shows the Appverse APIs available for each mobile platform (including which *Unity JS Framework* version each API is available from):
 
-|_\12. Application |
-| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+|_\12. APPLICATION |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Is in Background | 2.0 |  Y | Y | N |
 | Background Listener | 2.0 | Y | Y | N |
 | Foreground Listener | 2.0 | Y | Y | N |
 | Back Button Listener | 3.0 | N ^N/A^ | Y | N |
 |_\12. |
 |_\12. |
-|_\12. Analytics |
-| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+|_\12. ANALYTICS |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Start Tracking | 3.0 |  Y | Y | N |
 | Track Event | 3.0 |  Y | Y | N |
 | TrackPageView | 3.0 |  Y | Y | N |
 | Stop Tracking | 3.0 |  Y | Y | N |
 |_\12. |
 |_\12. |
-|_\12. Calendar |
-| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+|_\12. CALENDAR |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Create Calendar Entry  | 1.0 | Y <br> ^issues with recurrence and alarms^ | Y <br> ^issues with recurrence and alarms^ | N |
 | Delete Calendar Entry	 | 1.0 | N | N | N |
 | List Calendar Entries By Date | 1.0 | Y <br> ^further testing required^ | Y <br> ^further testing required^ | N |
 | Move Calendar Entry | 1.0 | N | N | N |
 |_\12. |
 |_\12. |
-|_\12. Contacts |
-| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+|_\12. CONTACTS |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Create Contact | 1.0 | Y | Y | N |
 | Delete Contact | 1.0 | N | N | N |
 | List Contacts | 1.0 | Y | Y | N |
 | Query Contacts | 1.0| Y | Y | N |
-|_Update Contact | 1.0 | N | N | N |
-|_\12. |
+| Update Contact | 1.0 | N | N | N |
 |_\12. |
 |_\12. CPU |
-| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get CPU Info | 1.0 | N <br> ^not available on iOS SDK^| N | Y |
+|_\12. |
+|_\12. DATABASE |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Update Contact | 1.0 | Y | Y | Y |
+| Create Database | 1.0 | Y | Y | Y |
+| Create Table | 1.0 | Y | Y | Y |
+| Delete Database | 1.0 | Y | Y | Y |
+| Delete Table | 1.0 | Y | Y | Y |
+| Execute SQL Query | 1.0 | Y | Y | Y |
+| Execute SQL Statement | 1.0 | Y | Y | Y |
+| Execute SQL Transaction | 1.0 | Y | Y | Y |
+| Exists Table | 1.0 | Y | Y | Y |
+| Exists Database | 1.0 | Y | Y | Y |
+| Get Database by Name | 1.0 | Y | Y | Y |
+| Get Databases List | 1.0 | Y | Y | Y |
+| Get Tables Names | 1.0 | Y | Y | Y |
+|_\12. |
+|_\12. DISPLAY |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Display Info | 1.0 | Y | Y | Y |
+| Get Number of Displays | 1.0 | Y | Y <br> ^returns allways 1^| Y |
+| Get Current Orientation | 1.0 | Y | Y | Y |
+| Get Orientation Supported | 1.0 | Y <br> ^returns portrait&landscape^ | Y <br> ^returns portrait&landscape^ | Y |
+| Is Orientation Locked | 2.0| Y | Y | N |
+| Lock Orientation | 2.0 | Y | Y | N |
+| Show Splash Screen | 3.2 | Y | Y | N |
+| Dismiss Splash Screen | 3.2 | Y | Y | N |
+|_\12. |
+|_\12. |
+|_\12. FILESYSTEM |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Create Directory | 1.0 | Y | Y | Y |
+| Create File | 1.0 | Y | Y | Y |
+| Delete Directory | 1.0 | Y | Y | Y |
+| Delete File | 1.0 | Y | Y | Y |
+| Exists Directory | 1.0 | Y | Y | Y |
+| Exists File | 1.0 | Y | Y | Y |
+| Get Directory Root | 1.0 | Y | Y | Y |
+| List Directories | 1.0 | Y | Y | Y |
+| List Files | 1.0 | Y | Y | Y |
+| Read File | 1.0 | Y | Y | Y |
+| Write File | 1.0 | Y | Y | Y |
+| CopyFromResources | 1.1 | Y | Y | Y <br> ^"resources" path pending to be defined for this platform^ |
+| CopyFromRemote | 2.1 | Y | Y <br> ^implemented, but pending to be fully tested^ | Y |
+|_\12. |
+|_\12. GEOLOCATION AND MAP |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Coordinates | 1.0 | Y | Y | N |
+| Get Heading | 1.0 | Y | Y | N |
+| Get Orientation | 1.0 | Y | Y | N |
+| Get Velocity | 1.0 | Y | Y | N |
+| Get Acceleration | 1.0 | Y | Y | N |
+| Get GEO Decoder Attributes | 1.0 | Y | N | N |
+| Is GPS Enabled | 3.8 | Y | Y | N |
+| Update Location | 1.0 | Y | Y | N |
+| Update Heading | 1.0 | Y | Y | N |
+| ProximitySensor | 1.0 | Y | Y | N |
+| Show Map | 1.0 | Y | N | N |
+| Set Map Settings | 1.0 | Y | N | N |
+| Get POI | 1.0 | Y | Y | N |
+| Get POI List | 1.0 | Y | Y | N |
+| Update POI | 1.0 | Y | Y | N |
+| Remove POI | 1.0 | Y | Y | N |
+|_\12. |
+|_\12. |
+|_\12. HUMAN INTERACTION |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Copy To Clipboard | 3.2 | Y | Y | N |
+| Get Current Locale | 1.0 | Y | Y | Y |
+| Get Locale Supported | 1.0 | Y | Y | Y |
+| Get Input Buttons | 1.0 | N | N | N |
+| Get Input Gestures | 1.0 | N | N | N |
+| Get Current Input Method | 1.0 | N | N | N |
+| Get Input Methods | 1.0 | N | N | N |
 |_\12. |
 |_\12. |
