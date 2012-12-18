@@ -1,5 +1,6 @@
 *Supported Features*
-The following table shows the Appverse APIs available for each mobile platform (including which *Unity JS Framework* version each API is available from):
+The following table shows the *Appverse* APIs available for each mobile platform (including which *Appverse JS Framework* version each API is available from)
+
 
 |_\12. APPLICATION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
@@ -111,4 +112,91 @@ The following table shows the Appverse APIs available for each mobile platform (
 | Get Current Input Method | 1.0 | N | N | N |
 | Get Input Methods | 1.0 | N | N | N |
 |_\12. |
+|_\12. INTERNATIONALIZATION |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Locale Supported | 1.0 | Y | Y | Y |
+| Get Resource Literal | 1.0 | Y | Y | Y |
+| Get Resource Literals | 3.2 | Y | Y | Y |
 |_\12. |
+|_\12. I/O SERVICES |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Service | 1.0 | Y | Y | Y |
+| Get Services List | 1.0 | Y | Y | Y |
+| Invoke Service | 1.0 | Y | Y | Y |
+|_\12. |
+|_\12. MEDIA |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Current Media | 1.0 | Y | Y <br> ^mock data^ | N |
+| Get Metadata | 1.0 | Y | N | N |
+| Play/Pause/Stop/Seek Media | 1.0 | Y | Y | N |
+| Play Stream | 1.0 | Y | Y | N |
+| Audio Recording | 1.0 | N | N | N |
+| Video Recording | 1.0 | N | N | N |
+| Get Media Player State | 1.0 | Y | Y | N |
+| Get Photo Snapshot | 3.1 | Y | Y | N |
+| Take Photo Snapshot | 3.1 | Y | Y | N |
+|_\12. |
+|_\12. MEMORY |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Available Memory | 1.0 | N | N | N |
+| Get Memory Available Types | 1.0 | N | Y | N |
+| Get Memory Types | 1.0 | Y <bt> ^harcoded types^ | Y | N |
+| Get Memory Uses | 1.0 | Y <bt> ^harcoded uses^ | Y | N |
+| Get Memory Status | 1.0 | N | Y | N |
+|_\12. |
+|_\12. MESSAGING |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Send Email | 1.0 | Y | Y | Y |
+| Send Message MMS | 1.0 | N | N | N |
+| Send Message SMS | 1.0 | Y | Y | Y |
+|_\12. |
+|_\12. NETWORK |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Is Network Reachable | 1.0 | Y | Y | Y |
+| Get Reachable Network Type | 1.0 | Y | Y | Y |
+| Get Reachable Network Type List | 1.0 | Y | Y | Y |
+| Get Network Types Supported | 1.0 | Y | Y | Y |
+| Open Browser | 2.0 | Y | Y | Y |
+| Show HTML | 2.0 | Y | Y | Y |
+| Download File | 2.0 | Y | Y | Y |
+|_\12. |
+|_\12. NOTIFICATION |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Notify Activity | 1.0 | Y | Y | Y |
+| Notify Loading | 1.0 | Y | Y | Y |
+| Notify Alert | 1.0 | Y | Y | Y |
+| Beep | 1.0 | Y | Y | Y |
+| Blink | 1.0 | N | N | N |
+| Vibrate | 1.0 | Y | Y | Y |
+|_\12. |
+|_\12. |
+|_\12. OPERATING SYSTEM |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Dismiss Application | 3.8 | N <br> ^N/A^ | Y | N |
+| Get Hardware Info | 1.0 | Y | Y | Y |
+| Get OS Info | 1.0 | Y | Y | Y |
+| Get User Agent | 1.0 | Y | Y | Y |
+|_\12. |
+|_\12. |
+|_\12. POWER |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Power Info | 1.0 | Y | Y | Y |
+| Get Power Remaining Time | 1.0 | Y | Y | Y |
+|_\12. |
+|_\12. |
+|_\12. SECURITY |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Is Device Modified | 3.7 | Y | Y | N |
+|_\12. |
+|_\12. TELEPHONY |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Call Number | 1.0 | Y | Y | N |
+|_\12. |
+|_\12. WEBTREKK |
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Start Tracking  | 3.8 | Y | Y | N |
+| Stop Tracking  | 3.8 | Y | Y | N |
+| Track Content  | 3.8 | Y | Y | N |
+| Track Click  | 3.8 | Y | Y | N |
+| Set Request Interval | 3.8 | Y | Y | N |
+
