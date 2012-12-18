@@ -1,0 +1,27 @@
+*Supported Features*
+The following table shows the Appverse APIs available for each mobile platform:
+
+|_\12. Application |
+{background:#ff0000}.| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+| Is in Background | 2.0 |  Y | Y | N |
+| Background Listener | 2.0 | Y | Y | N |
+| Foreground Listener | 2.0 | Y | Y | N |
+| Back Button Listener | 3.0 | N ^N/A^ | Y | N |
+|_\12. |
+|_\12. |
+|_\12. Analytics |
+| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+| Start Tracking | 3.0 |  Y | Y | N |
+| Track Event | 3.0 |  Y | Y | N |
+| TrackPageView | 3.0 |  Y | Y | N |
+| Stop Tracking | 3.0 |  Y | Y | N |
+|_\12. |
+|_\12. |
+|_\12. Calendar |
+| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+| Create Calendar Entry  | 1.0 | Y ^issues with recurrency and alarms^ | Y ^issues with recurrency and alarms^ | N |
+| Delete Calendar Entry	 | 1.0 | N | N | N |
+| List Calendar Entries By Date | 1.0 | Y ^further testing required^ | Y ^further testing required^ | N |
+| Move Calendar Entry | 1.0 | N | N | N |
+|_\12. |
+|_\12. |
