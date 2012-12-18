@@ -2,7 +2,7 @@
 The following table shows the Appverse APIs available for each mobile platform:
 
 |_\12. Application |
-{background:#ff0000}.| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
 | Is in Background | 2.0 |  Y | Y | N |
 | Background Listener | 2.0 | Y | Y | N |
 | Foreground Listener | 2.0 | Y | Y | N |
@@ -19,9 +19,23 @@ The following table shows the Appverse APIs available for each mobile platform:
 |_\12. |
 |_\12. Calendar |
 | *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
-| Create Calendar Entry  | 1.0 | Y ^issues with recurrency and alarms^ | Y ^issues with recurrency and alarms^ | N |
+| Create Calendar Entry  | 1.0 | Y <br> ^issues with recurrence and alarms^ | Y <br> ^issues with recurrence and alarms^ | N |
 | Delete Calendar Entry	 | 1.0 | N | N | N |
-| List Calendar Entries By Date | 1.0 | Y ^further testing required^ | Y ^further testing required^ | N |
+| List Calendar Entries By Date | 1.0 | Y <br> ^further testing required^ | Y <br> ^further testing required^ | N |
 | Move Calendar Entry | 1.0 | N | N | N |
+|_\12. |
+|_\12. |
+|_\12. Contacts |
+| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+| Create Contact | 1.0 | Y | Y | N |
+| Delete Contact | 1.0 | N | N | N |
+| List Contacts | 1.0 | Y | Y | N |
+| Query Contacts | 1.0| Y | Y | N |
+|_Update Contact | 1.0 | N | N | N |
+|_\12. |
+|_\12. |
+|_\12. CPU |
+| *Features* | *Added in Unity JS Framework* | *iOS* | *Android* | *Windows* |
+| Get CPU Info | 1.0 | N <br> ^not available on iOS SDK^| N | Y |
 |_\12. |
 |_\12. |
