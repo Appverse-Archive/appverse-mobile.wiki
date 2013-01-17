@@ -21,9 +21,10 @@ Note that an emulated target environment must be running, the install script wil
 
 ## Android SDK 
 Contains Ant and Android emulator
-
+Open source available here: http://developer.android.com/sdk/index.html
+run the application and run the simulator for target environment: android v17  (any phone) 
+name the target android-17 (found this name in the build.xml targets)
 
 ## iOS xCode
 
 ## Xamarin MonoDevelop
-
