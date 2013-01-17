@@ -19,11 +19,11 @@ This module contains the common Web **Resources** of Appverse.
 
 ### appverse-platform-ios 
 This module contains the Monotouch **C#** implementation of the core interfaces.
-appverse-platform-android 
+### appverse-platform-android 
 This module contains the Android **Java** implementation of the core interfaces.
 
 ### appverse-runtime-ios 
 - This module contains the iOS Monotouch **C#** implementation of the Appverse platform.
-appverse-runtime-android 
+### appverse-runtime-android 
 - This module contains the Android **Java** implementation of the Appverse platform.
 
