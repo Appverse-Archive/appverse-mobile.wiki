@@ -22,9 +22,14 @@ Note that an emulated target environment must be running, the install script wil
 ## Android SDK 
 Contains Ant and Android emulator
 Open source available here: http://developer.android.com/sdk/index.html
+
+you must run android update project to create the manifest files. 
 run the application and run the simulator for target environment: android v17  (any phone) 
 name the target android-17 (found this name in the build.xml targets)
 
+Note that a simulated device must be running before running the ant dinstall script. 
+For a list of available targets, run avd
+ 
 ## iOS xCode
 
 ## Xamarin MonoDevelop
