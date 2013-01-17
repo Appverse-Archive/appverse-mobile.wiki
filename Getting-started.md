@@ -5,7 +5,9 @@ Compile and publish the Sample applications
 
 
 This gives you a quick app installation for demonstration and appraisal of appverse and validates your system is correctly configured before creating your own apps from the appverse archetype.
+
 If you are new to mobile this is an excellent walkthrough for learning Android and iOS deployment. 
+
 If you are new to Appverse this is an excellent opportunity to confirm that the deploy to multiple environment is identical look and feel. 
 
 ### Target: Android 
