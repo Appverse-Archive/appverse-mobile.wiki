@@ -32,5 +32,10 @@ Note that a simulated device must be running before running the ant dinstall scr
 For a list of available targets, run avd
  
 ## iOS xCode
+Xcode iOS libraries and Virtual devices 
 
-## Xamarin MonoDevelop
+## Xamarin Mono | MonoDevelop 
+Required for csharp to native conversion
+MonoDevelop be used to publish to IOS virtual device and so can Xcode
+
+
