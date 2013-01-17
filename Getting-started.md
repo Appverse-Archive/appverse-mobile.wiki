@@ -1,4 +1,3 @@
-
 Reminder: Ensure all [[Required apps]] are installed. 
 
 ## Hello World application: AppverseTwitter
@@ -7,8 +6,11 @@ Compile and publish the Sample applications
 
 This gives you a quick app installation for demonstration and appraisal of appverse and validates your system is correctly configured before creating your own apps from the appverse archetype.
 If you are new to mobile this is an excellent walkthrough for learning Android and iOS deployment. 
+If you are new to Appverse this is an excellent opportunity to confirm that the deploy to multiple environment is identical look and feel. 
 
 ### Target: Android 
+Note that there currently is a compile error in the Android Sample. Please comment out the line in error. 
+
 start an android phone emulator with Android SDK's Android AVD Manager
 (the phone should appear on your screen and it will take several minutes for the OS to boot)
 
@@ -22,13 +24,24 @@ or
 
 run ant installd (if alread compiled)
 
-If the phone is done booting the install will the app and the success message will appear. 
+If the phone is done booting the install will the app and a success message will appear. 
+
+Explore App. 
+
 
 
 ### Target: iOS
 
+Open MonoDevelop and open the 'solution' 
+Compile and Run as (against target environment debug-iPhone or other device)
  
+target Release requires Mono license (?) and iPhone release requires Apple Developer license. 
 
+The iOS device simulation will appear on screen and appear as real life counterpart. 
+
+Explore the app. 
+
+ 
 
 
 
