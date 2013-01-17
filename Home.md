@@ -7,6 +7,6 @@ Welcome to the appverse-mobile wiki!
 Under construction
 * [[Introduction]]
 * [[Required Apps]]
+* [[Getting Started]]
 * [[Deployment Instructions]]
-
 
