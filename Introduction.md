@@ -2,15 +2,15 @@
 
 ## Overview 
 1. appverse-core 
-- This module contains the **Java** & **C#** implementation for the core interfaces of Appverse.
+This module contains the **Java** & **C#** implementation for the core interfaces of Appverse.
 
 2. appverse-core-webresources 
-- This module contains the common Web **Resources** of Appverse.
+This module contains the common Web **Resources** of Appverse.
 
 3. appverse-platform-ios 
-- This module contains the Monotouch **C#** implementation of the core interfaces.
+This module contains the Monotouch **C#** implementation of the core interfaces.
 appverse-platform-android 
-- This module contains the Android **Java** implementation of the core interfaces.
+This module contains the Android **Java** implementation of the core interfaces.
 
 4. appverse-runtime-ios 
 - This module contains the iOS Monotouch **C#** implementation of the Appverse platform.
