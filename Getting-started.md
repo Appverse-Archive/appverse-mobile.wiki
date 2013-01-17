@@ -1,3 +1,1 @@
-
-Ensure all **[Dependency Applications] are installed. 
-
+Ensure all [[Required apps]] are installed. 
