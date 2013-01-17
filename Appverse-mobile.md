@@ -3,7 +3,7 @@ Ant targets for excecuting build.xml files provided in the projects.
 Handles compiling and deploying java code to target Android devices. 
 More details to follow, basic example: 
 
-> ant clean debug  
+> ant clean debug>   
 build/package code
 > ant debug install 
 build and install/publish to target Android device
