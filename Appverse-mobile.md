@@ -22,6 +22,7 @@ Note that an emulated target environment must be running, the install script wil
 ## Android SDK 
 Contains Ant and Android emulator
 Open source available here: http://developer.android.com/sdk/index.html
+run sdk/tools/android and the Android SDK Manager will appear. Make sure you have Android version above v11. Current is Android 4.2 API 17
 
 you must run android update project to create the manifest files. 
 run the application and run the simulator for target environment: android v17  (any phone) 
