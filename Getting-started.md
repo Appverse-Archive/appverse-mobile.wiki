@@ -4,6 +4,13 @@ Reminder: Ensure all [[Required apps]] are installed.
 Download [Appverse-mobile](https://github.com/Appverse/appverse-mobile) from GitHub. 
 Appverse-mobile is a the part of the appverse project responsible for deploying app verse Apps to the various platforms/devices. 
 
+## If you've not used GitHub before:  
+For developers on a Mac there's a handy Mac client called GitHub that uses the Github Clone button on the top of the project page that provides a GUI to manage your various Github projects. 
+For developers using Eclipse/IntelliJ and others, you can download the project directly and import in your favorite IDE, or use a GitHub plugin. 
+
+Please read Terms of Service for Contributors here or Fork the project. 
+
+
 
 ## Hello World application: AppverseTwitter
 Compile and publish the Sample applications 
@@ -50,7 +57,6 @@ The iOS device simulation will appear on screen and appear as real life counterp
 Open and Test run the Twitter App. 
 
  
-
 
 
 
