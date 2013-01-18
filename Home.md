@@ -5,7 +5,7 @@ Welcome to the appverse-mobile wiki!
 * [[Appverse Supported Features]]
 * [Appverse Overview](http://appverse.github.com/appverse-mobile-docs/docs/index.html#!/guide)
 * [Appverse API](http://appverse.github.com/appverse-mobile-docs/docs/index.html#!/api )
-
+* [Appverse documentation](https://github.com/Appverse/appverse-docs)
 
 
 Under construction
@@ -14,3 +14,6 @@ Under construction
 * [[Required Apps]]
 * [[Getting Started]]
 * [[Deployment Instructions]]
+
+* [Appverse Public License](http://appverse.org/legal/appverse-license/) 
+
