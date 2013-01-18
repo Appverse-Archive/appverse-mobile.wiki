@@ -29,7 +29,7 @@ run ant installd (if alread compiled)
 
 If the phone is done booting the install will the app and a success message will appear. 
 
-Explore App. 
+Open and Test run the Twitter App. 
 
 
 
@@ -42,7 +42,7 @@ target Release requires Mono license (?) and iPhone release requires Apple Devel
 
 The iOS device simulation will appear on screen and appear as real life counterpart. 
 
-Explore the app. 
+Open and Test run the Twitter App. 
 
  
 
