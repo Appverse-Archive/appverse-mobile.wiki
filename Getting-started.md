@@ -1,5 +1,10 @@
 Reminder: Ensure all [[Required apps]] are installed. 
 
+
+Download [Appverse-mobile](https://github.com/Appverse/appverse-mobile) from GitHub. 
+Appverse-mobile is a the part of the appverse project responsible for deploying app verse Apps to the various platforms/devices. 
+
+
 ## Hello World application: AppverseTwitter
 Compile and publish the Sample applications 
 
@@ -45,7 +50,6 @@ The iOS device simulation will appear on screen and appear as real life counterp
 Open and Test run the Twitter App. 
 
  
-
 
 
 
