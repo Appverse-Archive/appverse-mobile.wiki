@@ -4,11 +4,12 @@ Reminder: Ensure all [[Required apps]] are installed.
 Compile and publish the Sample applications 
 
 
-This gives you a quick app installation for demonstration and appraisal of appverse and validates your system is correctly configured before creating your own apps from the appverse archetype.
+This gives you a quick app installation for demonstration and appraisal of appverse and validates your system meets all correctly configured for Android/iOS installation before creating your own apps from the appverse archetype.
 
 If you are new to mobile this is an excellent walkthrough for learning Android and iOS deployment. 
 
-If you are new to Appverse this is an excellent opportunity to confirm that the deploy to multiple environment is identical look and feel. 
+If you are new to Appverse this is an excellent opportunity to confirm that the deployed apps have an identical look & feel across multiple devices.
+
 
 ### Target: Android 
 Note that there currently is a compile error in the Android Sample. Please comment out the line in error. 
