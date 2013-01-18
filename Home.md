@@ -9,7 +9,7 @@ Welcome to the appverse-mobile wiki!
 
 
 Under construction
-* [[Why Appverse]]
+* [[Why use appverse for mobile development]]
 * [[Introduction]]
 * [[Required Apps]]
 * [[Getting Started]]
