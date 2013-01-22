@@ -14,6 +14,7 @@ Welcome to the appverse-mobile wiki!
 ### Documentation
 
 * [[Why use appverse for mobile development]]
+* [[Getting started in 5 minutes]]
 * [[Introduction]]
 * [[Required Apps]]
 * [[Getting Started]]
