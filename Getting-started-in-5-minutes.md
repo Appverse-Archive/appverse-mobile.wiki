@@ -14,7 +14,8 @@ Android Example:
 - Add the app verse Unity libraries: 
       * AppverseCoreJava.jar
       * AppversePlatformAndroid.jar
-(optional)
+
+* (optional)
       * libGoogleAnalytics.jar
       * SpongyCastle_147.jar
       * WebtrekkAndroidTrackingLibrary.jar
