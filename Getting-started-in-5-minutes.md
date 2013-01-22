@@ -12,11 +12,11 @@ Android example:
 Android Example: 
 - Create a new Android project
 - Add the app verse Unity libraries: 
-1. AppverseCoreJava.jar
-2. AppversePlatformAndroid.jar
+      * AppverseCoreJava.jar
+      * AppversePlatformAndroid.jar
 (optional)
-3. libGoogleAnalytics.jar
-4. SpongyCastle_147.jar
-5. WebtrekkAndroidTrackingLibrary.jar
+      * libGoogleAnalytics.jar
+      * SpongyCastle_147.jar
+      * WebtrekkAndroidTrackingLibrary.jar
 
 
