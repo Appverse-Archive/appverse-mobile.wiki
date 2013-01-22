@@ -1,4 +1,3 @@
-
 Checkout appverse-mobile and import appverse-mobile/appverse-samples in your IDE of choice
 Available options are: Eclipse/IntelliJ, NetBeans, Xcode (iOS)
 
@@ -11,3 +10,13 @@ Android example:
 
 ## If you are an experienced mobile developer: 
 Android Example: 
+- Create a new Android project
+- Add the app verse Unity libraries: 
+1. AppverseCoreJava.jar
+2. AppversePlatformAndroid.jar
+(optional)
+3. libGoogleAnalytics.jar
+4. SpongyCastle_147.jar
+5. WebtrekkAndroidTrackingLibrary.jar
+
+
