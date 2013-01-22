@@ -11,6 +11,6 @@ Advantages of Appverse
 
 * responsive developers/contributors
 * open source
-* built on top of mature frameworks like Cordova, Mono, etc..
+* built on top of mature frameworks like Apache Cordova, Mono/MonoTouch, Sencha, etc..
 * Expansive API (layout and charts built-in) 
 
