@@ -20,4 +20,8 @@ Android Example:
       * SpongyCastle_147.jar
       * WebtrekkAndroidTrackingLibrary.jar
 
+The jar files can be compiled from Source on Github with Ant build files. 
+Or use the compiled libraries from the sample app
+
+
 
