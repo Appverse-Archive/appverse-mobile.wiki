@@ -9,7 +9,7 @@ There are many challenges when developing mobile applications:
 
 Advantages of Appverse
 
-* responsive developer/contributors
+* responsive developers/contributors
 * open source
 * built on top of mature frameworks like Cordova, Mono, etc..
 * Expansive API (layout and charts built-in) 
