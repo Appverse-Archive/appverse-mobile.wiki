@@ -15,13 +15,9 @@ Android Example:
       * AppverseCoreJava.jar
       * AppversePlatformAndroid.jar
 
-* (optional)
-      * libGoogleAnalytics.jar
-      * SpongyCastle_147.jar
-      * WebtrekkAndroidTrackingLibrary.jar
-
 The jar files can be compiled from Source on Github with Ant build files. 
 Or use the compiled libraries from the sample app
 
+- import MainActivity.java and BrowserActivity.java
 
 
