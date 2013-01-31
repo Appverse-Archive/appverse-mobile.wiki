@@ -1,8 +1,30 @@
 *Supported Features*
 The following table shows the *Appverse* APIs available for each mobile platform (including which *Appverse JS Framework* version each API is available from)
 
+* "Application":#tag_application
+* "Analytics":#tag_analytics
+* "Calendar":#tag_calendar
+* "Contacts":#tag_contacts
+* "CPU":#tag_cpu
+* "Database":#tag_database
+* "Display":#tag_display
+* "FileSystem":#tag_filesystem
+* "Geolocation":#tag_geo
+* "Human Intreaction":#tag_human
+* "Internationalization":#tag_i18n
+* "I/O Services":#tag_io
+* "Media":#tag_media
+* "Memory":#tag_memory
+* "Messaging":#tag_messaging
+* "Network":#tag_net
+* "Notification":#tag_notify
+* "Operating System":#tag_os
+* "Power":#tag_power
+* "Security":#tag_security
+* "Telephony":#tag_tel
+* "Webtrekk":#tag_webtrekk
 
-|_\12. APPLICATION |
+|_\12. <a name="tag_application"/> APPLICATION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Is in Background | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Background Listener | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
@@ -10,7 +32,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Back Button Listener | 3.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/> ^N/A^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
-|_\12. ANALYTICS |
+|_\12. <a name="tag_analytics"/> ANALYTICS |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Start Tracking | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Track Event | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
@@ -18,7 +40,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Stop Tracking | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
-|_\12. CALENDAR |
+|_\12. <a name="tag_calendar"/> CALENDAR |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Create Calendar Entry  | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Delete Calendar Entry	 | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
@@ -26,7 +48,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Move Calendar Entry | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
-|_\12. CONTACTS |
+|_\12. <a name="tag_contacts"/> CONTACTS |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Create Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Delete Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
@@ -34,11 +56,11 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Query Contacts | 1.0|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Update Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
-|_\12. CPU |
+|_\12. <a name="tag_cpu"/> CPU |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get CPU Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/><br> ^not available on iOS SDK^|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
-|_\12. DATABASE |
+|_\12. <a name="tag_database"/> DATABASE |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Create Database | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Create Table | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
@@ -53,7 +75,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Get Databases List | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Get Tables Names | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
-|_\12. DISPLAY |
+|_\12. <a name="tag_display"/> DISPLAY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get Display Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/> <br> ^data needs to be returned by callback^|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Get Number of Displays | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/information.png"/><br> ^hardcoded returns allways 1^|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
@@ -65,7 +87,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Dismiss Splash Screen | 3.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
-|_\12. FILESYSTEM |
+|_\12. <a name="tag_filesystem"/> FILESYSTEM |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Create Directory | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Create File | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
@@ -81,7 +103,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | CopyFromResources | 1.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^"resources" path pending to be defined for this platform^ |
 | CopyFromRemote | 2.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^implemented, but pending to be fully tested^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
-|_\12. GEOLOCATION AND MAP |
+|_\12. <a name="tag_geo"/> GEOLOCATION AND MAP |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get Coordinates | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Heading | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
@@ -101,7 +123,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Remove POI | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
-|_\12. HUMAN INTERACTION |
+|_\12. <a name="tag_human"/> HUMAN INTERACTION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Copy To Clipboard | 3.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Current Locale | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
@@ -111,19 +133,19 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Get Current Input Method | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Input Methods | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
-|_\12. INTERNATIONALIZATION |
+|_\12. <a name="tag_i18n"/> INTERNATIONALIZATION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get Locale Supported | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Get Resource Literal | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Get Resource Literals | 3.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
-|_\12. I/O SERVICES |
+|_\12. <a name="tag_io"/> I/O SERVICES |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get Service | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Get Services List | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Invoke Service | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
-|_\12. MEDIA |
+|_\12. <a name="tag_media"/> MEDIA |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get Current Media | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/information.png"/><br> ^mock data^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Metadata | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
@@ -135,7 +157,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Get Photo Snapshot | 3.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Take Photo Snapshot | 3.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
-|_\12. MEMORY |
+|_\12. <a name="tag_memory"/> MEMORY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get Available Memory | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Memory Available Types | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
@@ -143,13 +165,13 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Get Memory Uses | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/information.png"/><bt> ^harcoded uses^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Memory Status | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
-|_\12. MESSAGING |
+|_\12. <a name="tag_messaging"/> MESSAGING |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Send Email | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Send Message MMS | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Send Message SMS | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
-|_\12. NETWORK |
+|_\12. <a name="tag_net"/> NETWORK |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Is Network Reachable | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Get Reachable Network Type | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
@@ -159,7 +181,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Show HTML | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Download File | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
-|_\12. NOTIFICATION |
+|_\12. <a name="tag_notify"/> NOTIFICATION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Notify Activity | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Notify Loading | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
@@ -169,7 +191,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Vibrate | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. |
-|_\12. OPERATING SYSTEM |
+|_\12. <a name="tag_os"/> OPERATING SYSTEM |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Dismiss Application | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/><br> ^N/A^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Hardware Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
@@ -177,21 +199,21 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Get User Agent | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. |
-|_\12. POWER |
+|_\12. <a name="tag_power"/> POWER |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Get Power Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Get Power Remaining Time | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. |
-|_\12. SECURITY |
+|_\12. <a name="tag_security"/> SECURITY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Is Device Modified | 3.7 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
-|_\12. TELEPHONY |
+|_\12. <a name="tag_tel"/> TELEPHONY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Call Number | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
-|_\12. WEBTREKK |
+|_\12. <a name="tag_webtrekk"/> WEBTREKK |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
 | Start Tracking  | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Stop Tracking  | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
