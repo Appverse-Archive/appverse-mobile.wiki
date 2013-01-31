@@ -4,199 +4,199 @@ The following table shows the *Appverse* APIs available for each mobile platform
 
 |_\12. APPLICATION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Is in Background | 2.0 |  Y | Y | N |
-| Background Listener | 2.0 | Y | Y | N |
-| Foreground Listener | 2.0 | Y | Y | N |
-| Back Button Listener | 3.0 | N ^N/A^ | Y | N |
+| Is in Background | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Background Listener | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Foreground Listener | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Back Button Listener | 3.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/> ^N/A^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
 |_\12. ANALYTICS |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Start Tracking | 3.0 |  Y | Y | N |
-| Track Event | 3.0 |  Y | Y | N |
-| TrackPageView | 3.0 |  Y | Y | N |
-| Stop Tracking | 3.0 |  Y | Y | N |
+| Start Tracking | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Track Event | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| TrackPageView | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Stop Tracking | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
 |_\12. CALENDAR |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Create Calendar Entry  | 1.0 | Y <br> ^issues with recurrence and alarms^ | Y <br> ^issues with recurrence and alarms^ | N |
-| Delete Calendar Entry	 | 1.0 | N | N | N |
-| List Calendar Entries By Date | 1.0 | Y <br> ^further testing required^ | Y <br> ^further testing required^ | N |
-| Move Calendar Entry | 1.0 | N | N | N |
+| Create Calendar Entry  | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Delete Calendar Entry	 | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| List Calendar Entries By Date | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^further testing required^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^further testing required^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Move Calendar Entry | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
 |_\12. CONTACTS |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Create Contact | 1.0 | Y | Y | N |
-| Delete Contact | 1.0 | N | N | N |
-| List Contacts | 1.0 | Y | Y | N |
-| Query Contacts | 1.0| Y | Y | N |
-| Update Contact | 1.0 | N | N | N |
+| Create Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Delete Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| List Contacts | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Query Contacts | 1.0|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Update Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. CPU |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get CPU Info | 1.0 | N <br> ^not available on iOS SDK^| N | Y |
+| Get CPU Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/><br> ^not available on iOS SDK^|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. DATABASE |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Update Contact | 1.0 | Y | Y | Y |
-| Create Database | 1.0 | Y | Y | Y |
-| Create Table | 1.0 | Y | Y | Y |
-| Delete Database | 1.0 | Y | Y | Y |
-| Delete Table | 1.0 | Y | Y | Y |
-| Execute SQL Query | 1.0 | Y | Y | Y |
-| Execute SQL Statement | 1.0 | Y | Y | Y |
-| Execute SQL Transaction | 1.0 | Y | Y | Y |
-| Exists Table | 1.0 | Y | Y | Y |
-| Exists Database | 1.0 | Y | Y | Y |
-| Get Database by Name | 1.0 | Y | Y | Y |
-| Get Databases List | 1.0 | Y | Y | Y |
-| Get Tables Names | 1.0 | Y | Y | Y |
+| Update Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Create Database | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Create Table | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Delete Database | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Delete Table | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Execute SQL Query | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Execute SQL Statement | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Execute SQL Transaction | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Exists Table | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Exists Database | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Database by Name | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Databases List | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Tables Names | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. DISPLAY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get Display Info | 1.0 | Y | Y | Y |
-| Get Number of Displays | 1.0 | Y | Y <br> ^returns allways 1^| Y |
-| Get Current Orientation | 1.0 | Y | Y | Y |
-| Get Orientation Supported | 1.0 | Y <br> ^returns portrait&landscape^ | Y <br> ^returns portrait&landscape^ | Y |
-| Is Orientation Locked | 2.0| Y | Y | N |
-| Lock Orientation | 2.0 | Y | Y | N |
-| Show Splash Screen | 3.2 | Y | Y | N |
-| Dismiss Splash Screen | 3.2 | Y | Y | N |
+| Get Display Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Number of Displays | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^returns allways 1^|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Current Orientation | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Orientation Supported | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^returns portrait&landscape^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^returns portrait&landscape^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Is Orientation Locked | 2.0|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Lock Orientation | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Show Splash Screen | 3.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Dismiss Splash Screen | 3.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
 |_\12. FILESYSTEM |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Create Directory | 1.0 | Y | Y | Y |
-| Create File | 1.0 | Y | Y | Y |
-| Delete Directory | 1.0 | Y | Y | Y |
-| Delete File | 1.0 | Y | Y | Y |
-| Exists Directory | 1.0 | Y | Y | Y |
-| Exists File | 1.0 | Y | Y | Y |
-| Get Directory Root | 1.0 | Y | Y | Y |
-| List Directories | 1.0 | Y | Y | Y |
-| List Files | 1.0 | Y | Y | Y |
-| Read File | 1.0 | Y | Y | Y |
-| Write File | 1.0 | Y | Y | Y |
-| CopyFromResources | 1.1 | Y | Y | Y <br> ^"resources" path pending to be defined for this platform^ |
-| CopyFromRemote | 2.1 | Y | Y <br> ^implemented, but pending to be fully tested^ | Y |
+| Create Directory | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Create File | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Delete Directory | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Delete File | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Exists Directory | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Exists File | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Directory Root | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| List Directories | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| List Files | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Read File | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Write File | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| CopyFromResources | 1.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^"resources" path pending to be defined for this platform^ |
+| CopyFromRemote | 2.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^implemented, but pending to be fully tested^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. GEOLOCATION AND MAP |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get Coordinates | 1.0 | Y | Y | N |
-| Get Heading | 1.0 | Y | Y | N |
-| Get Orientation | 1.0 | Y | Y | N |
-| Get Velocity | 1.0 | Y | Y | N |
-| Get Acceleration | 1.0 | Y | Y | N |
-| Get GEO Decoder Attributes | 1.0 | Y | N | N |
-| Is GPS Enabled | 3.8 | Y | Y | N |
-| Update Location | 1.0 | Y | Y | N |
-| Update Heading | 1.0 | Y | Y | N |
-| ProximitySensor | 1.0 | Y | Y | N |
-| Show Map | 1.0 | Y | N | N |
-| Set Map Settings | 1.0 | Y | N | N |
-| Get POI | 1.0 | Y | Y | N |
-| Get POI List | 1.0 | Y | Y | N |
-| Update POI | 1.0 | Y | Y | N |
-| Remove POI | 1.0 | Y | Y | N |
+| Get Coordinates | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Heading | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Orientation | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Velocity | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Acceleration | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get GEO Decoder Attributes | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Is GPS Enabled | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Update Location | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Update Heading | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| ProximitySensor | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Show Map | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Set Map Settings | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get POI | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get POI List | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Update POI | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Remove POI | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
 |_\12. HUMAN INTERACTION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Copy To Clipboard | 3.2 | Y | Y | N |
-| Get Current Locale | 1.0 | Y | Y | Y |
-| Get Locale Supported | 1.0 | Y | Y | Y |
-| Get Input Buttons | 1.0 | N | N | N |
-| Get Input Gestures | 1.0 | N | N | N |
-| Get Current Input Method | 1.0 | N | N | N |
-| Get Input Methods | 1.0 | N | N | N |
+| Copy To Clipboard | 3.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Current Locale | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Locale Supported | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Input Buttons | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Input Gestures | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Current Input Method | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Input Methods | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. INTERNATIONALIZATION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get Locale Supported | 1.0 | Y | Y | Y |
-| Get Resource Literal | 1.0 | Y | Y | Y |
-| Get Resource Literals | 3.2 | Y | Y | Y |
+| Get Locale Supported | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Resource Literal | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Resource Literals | 3.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. I/O SERVICES |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get Service | 1.0 | Y | Y | Y |
-| Get Services List | 1.0 | Y | Y | Y |
-| Invoke Service | 1.0 | Y | Y | Y |
+| Get Service | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Services List | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Invoke Service | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. MEDIA |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get Current Media | 1.0 | Y | Y <br> ^mock data^ | N |
-| Get Metadata | 1.0 | Y | N | N |
-| Play/Pause/Stop/Seek Media | 1.0 | Y | Y | N |
-| Play Stream | 1.0 | Y | Y | N |
-| Audio Recording | 1.0 | N | N | N |
-| Video Recording | 1.0 | N | N | N |
-| Get Media Player State | 1.0 | Y | Y | N |
-| Get Photo Snapshot | 3.1 | Y | Y | N |
-| Take Photo Snapshot | 3.1 | Y | Y | N |
+| Get Current Media | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^mock data^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Metadata | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Play/Pause/Stop/Seek Media | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Play Stream | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Audio Recording | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Video Recording | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Media Player State | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Photo Snapshot | 3.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Take Photo Snapshot | 3.1 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. MEMORY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get Available Memory | 1.0 | N | N | N |
-| Get Memory Available Types | 1.0 | N | Y | N |
-| Get Memory Types | 1.0 | Y <bt> ^harcoded types^ | Y | N |
-| Get Memory Uses | 1.0 | Y <bt> ^harcoded uses^ | Y | N |
-| Get Memory Status | 1.0 | N | Y | N |
+| Get Available Memory | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Memory Available Types | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Memory Types | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><bt> ^harcoded types^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Memory Uses | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><bt> ^harcoded uses^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Memory Status | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. MESSAGING |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Send Email | 1.0 | Y | Y | Y |
-| Send Message MMS | 1.0 | N | N | N |
-| Send Message SMS | 1.0 | Y | Y | Y |
+| Send Email | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Send Message MMS | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Send Message SMS | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. NETWORK |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Is Network Reachable | 1.0 | Y | Y | Y |
-| Get Reachable Network Type | 1.0 | Y | Y | Y |
-| Get Reachable Network Type List | 1.0 | Y | Y | Y |
-| Get Network Types Supported | 1.0 | Y | Y | Y |
-| Open Browser | 2.0 | Y | Y | Y |
-| Show HTML | 2.0 | Y | Y | Y |
-| Download File | 2.0 | Y | Y | Y |
+| Is Network Reachable | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Reachable Network Type | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Reachable Network Type List | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Network Types Supported | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Open Browser | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Show HTML | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Download File | 2.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. NOTIFICATION |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Notify Activity | 1.0 | Y | Y | Y |
-| Notify Loading | 1.0 | Y | Y | Y |
-| Notify Alert | 1.0 | Y | Y | Y |
-| Beep | 1.0 | Y | Y | Y |
-| Blink | 1.0 | N | N | N |
-| Vibrate | 1.0 | Y | Y | Y |
+| Notify Activity | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Notify Loading | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Notify Alert | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Beep | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Blink | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Vibrate | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. |
 |_\12. OPERATING SYSTEM |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Dismiss Application | 3.8 | N <br> ^N/A^ | Y | N |
-| Get Hardware Info | 1.0 | Y | Y | Y |
-| Get OS Info | 1.0 | Y | Y | Y |
-| Get User Agent | 1.0 | Y | Y | Y |
+| Dismiss Application | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/><br> ^N/A^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Get Hardware Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get OS Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get User Agent | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. |
 |_\12. POWER |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Get Power Info | 1.0 | Y | Y | Y |
-| Get Power Remaining Time | 1.0 | Y | Y | Y |
+| Get Power Info | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
+| Get Power Remaining Time | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 |_\12. |
 |_\12. |
 |_\12. SECURITY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Is Device Modified | 3.7 | Y | Y | N |
+| Is Device Modified | 3.7 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. TELEPHONY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Call Number | 1.0 | Y | Y | N |
+| Call Number | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. WEBTREKK |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Start Tracking  | 3.8 | Y | Y | N |
-| Stop Tracking  | 3.8 | Y | Y | N |
-| Track Content  | 3.8 | Y | Y | N |
-| Track Click  | 3.8 | Y | Y | N |
-| Set Request Interval | 3.8 | Y | Y | N |
+| Start Tracking  | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Stop Tracking  | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Track Content  | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Track Click  | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Set Request Interval | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 
