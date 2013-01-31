@@ -40,7 +40,6 @@ The following table shows the *Appverse* APIs available for each mobile platform
 |_\12. |
 |_\12. DATABASE |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Update Contact | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Create Database | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Create Table | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
 | Delete Database | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|
