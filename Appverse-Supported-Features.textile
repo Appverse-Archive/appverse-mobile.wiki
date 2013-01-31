@@ -20,9 +20,9 @@ The following table shows the *Appverse* APIs available for each mobile platform
 |_\12. |
 |_\12. CALENDAR |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
-| Create Calendar Entry  | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Create Calendar Entry  | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^issues with recurrence and alarms^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Delete Calendar Entry	 | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
-| List Calendar Entries By Date | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^further testing required^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/><br> ^further testing required^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| List Calendar Entries By Date | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^further testing required^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/warning.png"/><br> ^further testing required^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Move Calendar Entry | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
