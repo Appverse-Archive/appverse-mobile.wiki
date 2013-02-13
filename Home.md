@@ -10,6 +10,7 @@ Welcome to the appverse-mobile wiki!
 * [Appverse API](http://appverse.github.com/appverse-mobile-docs/docs/index.html#!/api )
 * [Appverse documentation](https://github.com/Appverse/appverse-docs)
 * [[Appverse Supported Features]]
+ * [[Appverse Mobile Known Issues]]
 
 ### Documentation
 
