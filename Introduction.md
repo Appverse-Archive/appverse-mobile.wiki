@@ -23,7 +23,7 @@ This module contains the Monotouch **C#** implementation of the core interfaces.
 This module contains the Android **Java** implementation of the core interfaces.
 
 ### appverse-runtime-ios 
-- This module contains the iOS Monotouch **C#** implementation of the Appverse platform.
+This module contains the iOS Monotouch **C#** implementation of the Appverse platform.
 ### appverse-runtime-android 
-- This module contains the Android **Java** implementation of the Appverse platform.
+This module contains the Android **Java** implementation of the Appverse platform.
 
