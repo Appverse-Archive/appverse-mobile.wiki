@@ -1,0 +1,42 @@
+## Introduction
+This document fully captures and explains all the security matters that **Appverse** takes into account when building and executing a ** secure mobile application**.
+
+## Encryption Algorithms
+Appverse supports [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) ( _Rijndael_ subset) encryption and [SHA1](http://en.wikipedia.org/wiki/SHA-1) hash functions on both iOS and Android platforms. 
+
+### iOS
+On iOS, these are provided by the **CommonCrypto API** (hardware accelerated on ARMv7 and above and unaccelerated on ARM6 based devices).
+
+Appverse wraps around existing iOS standard CommonCrypto APIs to provide the best level of performance during encryption/decryption processes on devices that support hardware acceleration. 
+
+These security features are provided in addition to **Data Protection** features of iOS application **provisioning** (entitlements, available only for public apps on the AppStore) as we support both **Public Enterprise App Distribution** – we want to provide the strongest levels of security irrespective of the distribution target. 
+
+### Android
+
+TBE
+
+## Use of ZIP files & WebView
+ZIP files are used to store the payload of the application – the application resources; html, css, javascripts, graphical resources, data resources, etc. – basically everything that comprises the HTML5 application and it’s logic. This means that the application has only 1 payload file within the binary instead of various resources scattered in its contents.
+
+The contents of this ZIP are **password protected** and **encrypted** using [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) (part of the standard ZIP algorithms and encrypted with the strongest cypher supported).
+
+If we just embedded HTML resources to our binary, a malicious user could extract these files from the IPA file (a straightforward process using only iTunes) and inspect the contents of the HTML file and JavaScript – thus exposing potentially sensitive information and interfaces to data to a malicious users. It should be noted that this is how _PhoneGap_ applications are built by default – resources are simply embedded without further treatment.
+
+We wanted to add security to the payload itself, that’s why we chose to use standard ZIP files (the app does not give away that the payload is in ZIP format) and have the content password protected and encrypted using AES-256 - a malicious user would have extreme difficulty in accessing the payload and inspect the contents of files. This obviously adds an important **layer of security** that is generally not available on other multiplatform tools.
+
+The native **UIWebView** component is used for HTML rendering and JavaScript execution. It does nothing else in terms of security. The UIWebView is provided with the content to be rendered by the platform – it is the platform that unencrypts the data when the content is requested.
+
+### Example
+
+For example, UIWebView is coded to request a URL, appverse://index.html [^] (or whatever) and the platform retrieves the content from the ZIP, unencrypts on-the-fly and provides the resource to the view for rendering. Pretty much the same as you would have on any http server paradigm only that this process occurs within the application itself locally. It is also worth noting that we use the standard UIWebView implementation and, as such, viewing of source from the UIWebView itself is impossible during runtime. This ensures that the source content is never exposed to the user. 
+
+## Hash Calculation
+After the binary portions of the application are compiled a **[SHA1](http://en.wikipedia.org/wiki/SHA-1) hash** is sourced from the binaries – thus a fingerprint of the binary. It is this password hash that is used to ZIP, password protect and encrypt the HTML application and resources.
+
+This hash is evidently different each time the application is build, thus, the hash is always different and **only known during build time**. When the app is executing, this hash is once again sourced from the binaries of the app in order to access the payload.
+
+Therefore, if the binary contents are tampered, the hash will no longer match and the application will be unable to access the ZIP files.
+
+Decompilation and recompilation of the binary (extremely difficult) will always yield a binary that is different – therefore, again, the hash would not match.
+
+The exercise is to make it extremely difficult for a malicious user to tamper with the application and, even if this is achieved, they would still be faced with authentication mechanisms that are server based and out of the reach of any reverse engineering.
