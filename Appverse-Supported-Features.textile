@@ -222,4 +222,4 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Set Request Interval | 3.8 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 
 <br>
-Please read [[Appverse Mobile Known Issues]] for further information
+Please read [[Mobile Platforms Known Issues]] for further information about detected issues.
