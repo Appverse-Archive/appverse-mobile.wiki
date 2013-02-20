@@ -10,13 +10,13 @@ Welcome to the appverse-mobile wiki!
 * [Appverse API](http://appverse.github.com/appverse-mobile-docs/docs/index.html#!/api )
 * [Appverse documentation](https://github.com/Appverse/appverse-docs)
 * [[Appverse Supported Features]]
- * [[Appverse Mobile Known Issues]]
 
 ### Documentation
 
 * [[Why use appverse for mobile development]]
 * [[Getting started in 5 minutes]]
 * [[Introduction]]
+* [[Mobile Platforms Known Issues]]
 * [[Required Apps]]
 * [[Getting Started]]
 * [[Deployment Instructions]]
