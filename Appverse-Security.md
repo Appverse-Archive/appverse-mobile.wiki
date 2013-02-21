@@ -1,10 +1,13 @@
 ## Introduction
 This document fully captures and explains all the security matters that **Appverse** takes into account when building and executing a **secure mobile application**.
 
+All Appverse Security features could be configured separately per application.
+
 * [Encryption Algorithms](#tag-encrypt)
 * [Application Resources Protection](#tag-zip)
 * [Hash Calculation](#tag-hash)
 * [Jailbreak / Rooted Device Detection](#tag-break)
+* [Certificates Validation](#tag-cert)
 
 ## Encryption Algorithms <a name="tag-encrypt"/>
 Appverse supports [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) ( _Rijndael_ subset) encryption and [SHA1](http://en.wikipedia.org/wiki/SHA-1) hash functions on both iOS and Android platforms. 
@@ -66,3 +69,27 @@ Appverse performs 3 checks on the Android platform:
 1. The existence of some specific build tags on the ROM (Vendor ROMs do not have those on them) 
 2. The existence the Superuser application.
 3. The execution of a process with super user privileges.
+
+## Certificates Validation  <a name="tag-cert"/>
+The Appverse platform is providing certificates validation as part of its core development.
+
+Each time an application performs an external connection, through the **I/O Services API**, the server certificate is validated. The external request is aborted for non validated certificates.
+
+The validation includes the following steps, and reports an error if any of these checks fail:
+
+* Validates certificate's dates and/or **expiration**.
+* Checks that the certificate is not **self signed**.
+* Validates that it is **issued** to the requested URL.; checking certificate's common name or issuer (preventing "man-in-the-middle" attacks).
+* Checks that certificate is issued by a **trusted CA root**.
+* Checks that this certificate is not included in the [CRL](http://es.wikipedia.org/wiki/Lista_de_revocaci%C3%B3n_de_certificados) (revocation list).
+* Checks that certificate **chain** does not have any contradition (end certificate, intermediate certificates and root certificate are all aligned).
+
+The validation process adds a connection time overhead that is mitigated by the usage of an internal **cache**. Certificates successfully validated, are stored in this memory cache for **10 minutes** keyed by a hashcode. Subsequent requests with the same server certificate (certificate hashcode is checked) won't perform again the validation during cached certificate expiration.
+
+### iOS
+On iOS, these validations are provided by the [ Bouncy Castle Crypto APIs ](http://www.bouncycastle.org/) (C# subset).
+
+### Android
+On Android, certificates validations are provided by the [Spongy Castle](http://rtyley.github.com/spongycastle/).
+
+BouncyCastle has both C# libraries and Java libraries; but Android ships with a cut-down version of BouncyCastle called SpongyCastle. It is unadvised to use BouncyCastle for Android, instead we used SpongyCastle since the use of BouncyCastle could come in conflict with the SpongyCastle loader.
