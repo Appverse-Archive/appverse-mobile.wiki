@@ -1,7 +1,12 @@
 ## Introduction
 This document fully captures and explains all the security matters that **Appverse** takes into account when building and executing a **secure mobile application**.
 
-## Encryption Algorithms
+* [Encryption Algorithms](#tag-encrypt)
+* [Application Resources Protection](#tag-zip)
+* [Hash Calculation](#tag-hash)
+* [Jailbreak / Rooted Device Detection](#tag-break)
+
+## Encryption Algorithms <a name="tag-encrypt"/>
 Appverse supports [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) ( _Rijndael_ subset) encryption and [SHA1](http://en.wikipedia.org/wiki/SHA-1) hash functions on both iOS and Android platforms. 
 
 ### iOS
@@ -15,8 +20,8 @@ These security features are provided in addition to **Data Protection** features
 
 TBE
 
-## Use of ZIP files & WebView
-ZIP files are used to store the payload of the application – the application resources; html, css, javascripts, graphical resources, data resources, etc. – basically everything that comprises the HTML5 application and it’s logic. This means that the application has only 1 payload file within the binary instead of various resources scattered in its contents.
+## Application Resources Protection <a name="tag-zip"/>
+**ZIP files** are used to store the payload of the application – the application resources; html, css, javascripts, graphical resources, data resources, etc. – basically everything that comprises the HTML5 application and it’s logic. This means that the application has only 1 payload file within the binary instead of various resources scattered in its contents.
 
 The contents of this ZIP are **password protected** and **encrypted** using [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) (part of the standard ZIP algorithms and encrypted with the strongest cypher supported).
 
@@ -30,7 +35,7 @@ The native **UIWebView** component is used for HTML rendering and JavaScript exe
 
 For example, UIWebView is coded to request a URL, appverse://index.html [^] (or whatever) and the platform retrieves the content from the ZIP, unencrypts on-the-fly and provides the resource to the view for rendering. Pretty much the same as you would have on any http server paradigm only that this process occurs within the application itself locally. It is also worth noting that we use the standard UIWebView implementation and, as such, viewing of source from the UIWebView itself is impossible during runtime. This ensures that the source content is never exposed to the user. 
 
-## Hash Calculation
+## Hash Calculation <a name="tag-hash"/>
 After the binary portions of the application are compiled a **[SHA1](http://en.wikipedia.org/wiki/SHA-1) hash** is sourced from the binaries – thus a fingerprint of the binary. It is this password hash that is used to ZIP, password protect and encrypt the HTML application and resources.
 
 This hash is evidently different each time the application is build, thus, the hash is always different and **only known during build time**. When the app is executing, this hash is once again sourced from the binaries of the app in order to access the payload.
@@ -40,3 +45,24 @@ Therefore, if the binary contents are tampered, the hash will no longer match an
 Decompilation and recompilation of the binary (extremely difficult) will always yield a binary that is different – therefore, again, the hash would not match.
 
 The exercise is to make it extremely difficult for a malicious user to tamper with the application and, even if this is achieved, they would still be faced with authentication mechanisms that are server based and out of the reach of any reverse engineering.
+
+## Jailbreak / Rooted Device Detection <a name="tag-break"/>
+
+Appverse jailbreak/rooted detection is implemented by performing some checks at system level. There is no native function that could check this information, so custom checks needed to be implemented. 
+
+Appverse custom checks cover all the known practices used in detecting jailbreak devices and the usual workarounds hackers used to bypass those checks. In addition, those checks are different depending on the mobile platform in evaluation.
+
+As soon as new "break practices" come up we will incorporate the corresponding detection checking to our **Security API**.
+
+### iOS
+Appverse performs 2 checks on the iOS platform:
+
+1. The existence of a Cydia application and the existence of an specific path location that jailbroken devices use to perform initial dumps.
+2. The access privileges the application has over restricted folders.
+
+### Android
+Appverse performs 3 checks on the Android platform:
+
+1. The existence of some specific build tags on the ROM (Vendor ROMs do not have those on them) 
+2. The existence the Superuser application.
+3. The execution of a process with super user privileges.
