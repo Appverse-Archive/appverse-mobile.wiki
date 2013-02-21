@@ -30,7 +30,7 @@ On Android, encryption is provided by the [Javax Crypto](http://developer.androi
 
 The contents of this ZIP are **password protected** and **encrypted** using [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) (part of the standard ZIP algorithms and encrypted with the strongest cypher supported).
 
-If we just embedded HTML resources to our binary, a malicious user could extract these files from the IPA file (a straightforward process using only iTunes) and inspect the contents of the HTML file and JavaScript – thus exposing potentially sensitive information and interfaces to data to a malicious users. It should be noted that this is how _PhoneGap_ applications are built by default – resources are simply embedded without further treatment.
+If we just embedded HTML resources to our binary, a malicious user could extract these files from the IPA file (a straightforward process using only iTunes) and inspect the contents of the HTML file and JavaScript – thus exposing potentially sensitive information and interfaces to data to a malicious users.
 
 We wanted to add security to the payload itself, that’s why we chose to use standard ZIP files (the app does not give away that the payload is in ZIP format) and have the content password protected and encrypted using AES-256 - a malicious user would have extreme difficulty in accessing the payload and inspect the contents of files. This obviously adds an important **layer of security** that is generally not available on other multiplatform tools.
 
