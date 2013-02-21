@@ -1,5 +1,5 @@
 ## Introduction
-This document fully captures and explains all the security matters that **Appverse** takes into account when building and executing a ** secure mobile application**.
+This document fully captures and explains all the security matters that **Appverse** takes into account when building and executing a **secure mobile application**.
 
 ## Encryption Algorithms
 Appverse supports [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) ( _Rijndael_ subset) encryption and [SHA1](http://en.wikipedia.org/wiki/SHA-1) hash functions on both iOS and Android platforms. 
