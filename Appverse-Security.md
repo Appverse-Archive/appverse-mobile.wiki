@@ -13,15 +13,17 @@ All Appverse Security features could be configured separately per application.
 Appverse supports [AES-256](http://es.wikipedia.org/wiki/Advanced_Encryption_Standard) ( _Rijndael_ subset) encryption and [SHA1](http://en.wikipedia.org/wiki/SHA-1) hash functions on both iOS and Android platforms. 
 
 ### iOS
-On iOS, these are provided by the **CommonCrypto API** (hardware accelerated on ARMv7 and above and unaccelerated on ARM6 based devices).
+On iOS, these are provided by the [CommonCrypto API](https://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man3/Common%20Crypto.3cc.html#//apple_ref/doc/man/3cc/CommonCrypto) (hardware accelerated on ARMv7 and above and unaccelerated on ARM6 based devices).
 
 Appverse wraps around existing iOS standard CommonCrypto APIs to provide the best level of performance during encryption/decryption processes on devices that support hardware acceleration. 
 
 These security features are provided in addition to **Data Protection** features of iOS application **provisioning** (entitlements, available only for public apps on the AppStore) as we support both **Public Enterprise App Distribution** – we want to provide the strongest levels of security irrespective of the distribution target. 
 
+See further information at [Encrypting and hashing data in iOS](https://developer.apple.com/library/mac/#documentation/security/Conceptual/cryptoservices/GeneralPurposeCrypto/GeneralPurposeCrypto.html)
+
 ### Android
 
-TBE
+On Android, encryption is provided by the [Javax Crypto](http://developer.android.com/reference/javax/crypto/package-summary.html) APIs already present in the Android SDK.
 
 ## Application Resources Protection <a name="tag-zip"/>
 **ZIP files** are used to store the payload of the application – the application resources; html, css, javascripts, graphical resources, data resources, etc. – basically everything that comprises the HTML5 application and it’s logic. This means that the application has only 1 payload file within the binary instead of various resources scattered in its contents.
