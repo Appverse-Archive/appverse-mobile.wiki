@@ -17,6 +17,7 @@ Welcome to the appverse-mobile wiki!
 * [[Getting started in 5 minutes]]
 * [[Introduction]]
 * [[Mobile Platforms Known Issues]]
+* [[Appverse Security]]
 * [[Required Apps]]
 * [[Getting Started]]
 * [[Deployment Instructions]]
