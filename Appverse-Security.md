@@ -83,7 +83,7 @@ The validation includes the following steps, and reports an error if any of thes
 * Checks that the certificate is not **self signed**.
 * Validates that it is **issued** to the requested URL.; checking certificate's common name or issuer (preventing "man-in-the-middle" attacks).
 * Checks that certificate is issued by a **trusted CA root**.
-* Checks that this certificate is not included in the [CRL](http://es.wikipedia.org/wiki/Lista_de_revocaci%C3%B3n_de_certificados) (revocation list).
+* Checks that this certificate is not revoked via [OCSP](http://es.wikipedia.org/wiki/Online_Certificate_Status_Protocol) (revocation list [CRL](http://es.wikipedia.org/wiki/Lista_de_revocaci%C3%B3n_de_certificados) is not used in Appverse due to its deficiencies and the more time spent in its validation).
 * Checks that certificate **chain** does not have any contradition (end certificate, intermediate certificates and root certificate are all aligned).
 
 The validation process adds a connection time overhead that is mitigated by the usage of an internal **cache**. Certificates successfully validated, are stored in this memory cache for **10 minutes** keyed by a hashcode. Subsequent requests with the same server certificate (certificate hashcode is checked) won't perform again the validation during cached certificate expiration.
