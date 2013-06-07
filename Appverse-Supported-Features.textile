@@ -151,6 +151,8 @@ The following table shows the *Appverse* APIs available for each mobile platform
 |_\12. |
 |_\12. <a name="tag_media"/> MEDIA |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Detect QR Code | 3.9 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Handle QR Code | 3.9 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Current Media | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/information.png"/><br> ^mock data^ |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Get Metadata | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Play/Pause/Stop/Seek Media | 1.0 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
