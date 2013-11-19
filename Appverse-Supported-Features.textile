@@ -235,7 +235,10 @@ The following table shows the *Appverse* APIs available for each mobile platform
 |_\12. |
 |_\12. <a name="tag_security"/> SECURITY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Get Stored Key/Value Pairs | 4.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Is Device Modified | 3.7 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Remove Stored Key/Value Pairs | 4.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Store Key/Value Pairs | 4.2 |<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. <a name="tag_tel"/> TELEPHONY |
 | *Features* | *Added in* | *iOS* | *Android* | *Windows* |
