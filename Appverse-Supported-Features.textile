@@ -4,6 +4,7 @@ The following table shows the *Appverse* APIs available for each mobile platform
 * "Application":#tag_application
 * "AppLoader":#tag_apploader
 * "Analytics":#tag_analytics
+* "Beacons":#tag_beacons
 * "Calendar":#tag_calendar
 * "Contacts":#tag_contacts
 * "CPU":#tag_cpu
@@ -53,6 +54,13 @@ The following table shows the *Appverse* APIs available for each mobile platform
 | Track Event | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | TrackPageView | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 | Stop Tracking | 3.0 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+|_\12. |
+|_\12. |
+|_\12. <a name="tag_beacons"/> BEACONS|
+| *Features* | *Added in* | *iOS* | *Android* | *Windows* |
+| Start Monitoring Region | 4.7 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Start Monitoring All Regions | 4.7 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
+| Stop Monitoring Beacons| 4.7 | <img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/check.png"/>|<img src="http://appverse.github.com/appverse-mobile-docs/docs/resources/images/error.png"/>|
 |_\12. |
 |_\12. |
 |_\12. <a name="tag_calendar"/> CALENDAR |
