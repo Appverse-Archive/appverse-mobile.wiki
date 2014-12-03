@@ -53,6 +53,8 @@ The exercise is to make it extremely difficult for a malicious user to tamper wi
 
 ## Jailbreak / Rooted Device Detection <a name="tag-break"/>
 
+> Update: more information here: **[Appverse Mobile Security](../../blob/master/SECURITY.md)**
+
 Appverse jailbreak/rooted detection is implemented by performing some checks at system level. There is no native function that could check this information, so custom checks needed to be implemented. 
 
 Appverse custom checks cover all the known practices used in detecting jailbreak devices and the usual workarounds hackers used to bypass those checks. In addition, those checks are different depending on the mobile platform in evaluation.
