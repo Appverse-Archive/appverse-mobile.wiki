@@ -53,7 +53,7 @@ The exercise is to make it extremely difficult for a malicious user to tamper wi
 
 ## Jailbreak / Rooted Device Detection <a name="tag-break"/>
 
-> Update: more information in **[Appverse Mobile Security](../../blob/master/SECURITY.md)**
+> Update: more information at **[Appverse Mobile Security](../../blob/master/SECURITY.md)**
 
 Appverse jailbreak/rooted detection is implemented by performing some checks at system level. There is no native function that could check this information, so custom checks needed to be implemented. 
 
