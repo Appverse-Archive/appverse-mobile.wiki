@@ -4,7 +4,6 @@ Welcome to the appverse-mobile wiki!
 
 ### Reference:
 
-* [Appverse Mobile website](http://appverse.org/projects/appverse-mobile/)
 * [Appverse Mobile resources](http://appverse.github.com/appverse-mobile/)
 * [Appverse Overview](http://appverse.github.com/appverse-mobile-docs/docs/index.html#!/guide)
 * [Appverse API](http://appverse.github.com/appverse-mobile-docs/docs/index.html#!/api )
@@ -24,5 +23,5 @@ Welcome to the appverse-mobile wiki!
 * [[Deployment Instructions]]
 
 Contribute to the project
-* [Appverse Contributors page](http://appverse.org/projects/appverse-mobile/)
+* [Appverse Contributors page](http://appverse.org/)
 * [Appverse Public License](http://appverse.org/legal/appverse-license/) 
